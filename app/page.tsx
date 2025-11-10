@@ -1,8 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { getTasks, addTask, updateTask, deleteTask } from "./actions/tasks"; // ✅ Caminho correto
-
+import { getTasks, addTask, updateTask, deleteTask } from "./actions/tasks"; 
 interface Task {
   id: number;
   title: string;
